@@ -1,0 +1,7 @@
+{
+  "version": "1.4.0",
+  "file": "magnaframe-zugriffssteuerung-1.4.0.zip",
+  "sha256": "4afa2022b7b54d88e21152b6f5457e602de0725ece3d6ae8d2b215d722d827ac",
+  "date": "2026-12-14",
+  "notes": "1.4.0:\nNeu: Updates über GitHub.\n- Neue Versionen erscheinen ab jetzt ganz normal unter „Plugins“ und lassen sich mit einem Klick einspielen. Nur Hauptadmins sehen das Update.\n- Jedes Paket wird vor dem Einspielen anhand seiner Prüfsumme kontrolliert. Stimmt sie nicht, bricht das Update ab.\n- Profile, Einstellungen und Protokoll bleiben unverändert."
+}
